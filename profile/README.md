@@ -11,7 +11,7 @@ Use it for one important site, a SaaS product, or an agency portfolio with dozen
 - Website: https://visualsentinel.com
 - Pricing: https://visualsentinel.com/pricing
   - Solo $15, Starter $30, Business $80 and Agency $300 USD a month. Yearly is 2 months free.
-  - Your site's first check is free. Then a 10-day free trial: no card needed with a work email. With a personal email address, you add a card ($0 today, billed on day 11 unless you cancel).
+  - 10-day free trial: the full product, no card needed. When it ends, nothing is charged and monitoring pauses until you subscribe.
   - 30-day money-back guarantee.
 - Documentation: https://docs.visualsentinel.com
 - Status page: https://status.visualsentinel.com
